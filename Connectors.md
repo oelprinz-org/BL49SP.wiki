@@ -7,6 +7,7 @@
 |PIN 4 | Pin 4 on Bosch LSU 4.9 - Heater +                                                                                          |
 |PIN 5 | Pin 5 on Bosch LSU 4.9 - IA                                                                                                |
 |PIN 6 | Pin 6 on Bosch LSU 4.9 - UN                                                                                                |
+
 ![Connector for the Bosch LSU 4.9](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/LambdaConnector.png)<br/>
 
 # **Power Supply and I/O**
