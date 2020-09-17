@@ -7,7 +7,7 @@
 | -------| --------------------------------------------------------------------------------------------------------------------------|
 |+UB     | Power Supply 10-16V                                                                                                       |
 |GND     | Ground                                                                                                                    |
-|IN      | No Connection oder GND, Connecting to Ground starts heating and measuring **(Maximum allowed voltage only 0-5V on this pin!)**|
+|IN      | No Connection or GND, Connecting to Ground starts heating and measuring **(Maximum allowed voltage only 0-5V on this pin!)**|
 |RXD     | TTL Serial Interface RXD (0-5V)                                                                                           |
 |lin Out | Linear Lambda Output 0,5-4,5V (equals AFR 10-20)                                                                          |
 |TXD     | TTL Serial Interface TXD (0-5V)                                                                                           |
@@ -29,7 +29,7 @@
 | SCK    | AVR ISP Interface SCK                                                                                                         |
 | GND    | AVR ISP Interface GND                                                                                                         |
 | RST    | AVR ISP Interface RST                                                                                                         |
-| IN     | No Connection oder GND, Connecting to Ground starts heating and measuring **(Maximum allowed voltage only 0-5V on this pin!)**|                                                                             
+| IN     | No Connection or GND, Connecting to Ground starts heating and measuring **(Maximum allowed voltage only 0-5V on this pin!)**|                                                                             
 | RXD    | TTL Serial Interface RXD (0-5V)                                                                                               |
 | TXD    | TTL Serial Interface TXD (0-5V)                                                                                               |
 | OUT    | Linear Lambda Output 0,5-4,5V (equals AFR 10-20)                                                                              |
