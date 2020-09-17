@@ -1,6 +1,6 @@
 ### **Connector for the Bosch LSU 4.9**
 
-![Connector for the Bosch LSU 4.9](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/LambdaConnector.png)
+![Connector for the Bosch LSU 4.9](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/LambdaConnector.png)<br/>
 
 
 ### **Power Supply and I/O**
@@ -12,10 +12,10 @@
 ### **lin Out: Linear Lambda Output 0,5-4,5V (equals AFR 10-20)**
 ### **TXD: TTL Serial Interface TXD (0-5V)**
 ### **+5V: +5V from the internal switching power supply**
-### **PWM: Programmable 0-5V PWM Output. Depending on software this can be used for narrowband simulation or external gauge**
+### **PWM: Programmable 0-5V PWM Output. Depending on software this can be used for narrowband simulation or external gauge**<br/>
 
 
 
 
 ### **AVR pin header and Serial Interface**
-![Power Supply and I/O](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/PinHeader.png)
+![Power Supply and I/O](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/PinHeader.png)<br/>
