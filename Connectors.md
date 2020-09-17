@@ -5,7 +5,6 @@
 
 ### **Power Supply and I/O**
 ![Power Supply and I/O](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/PowerSupply_IOs.png)
-
 ### **+UB: Power Supply 10-16V**
 ### **GND: Ground**
 ### **IN : No Connection oder GND, Connecting to Ground starts heating and measuring (Amximum allowed voltage only 0-5V on this pin!)**
@@ -14,6 +13,8 @@
 ### **TXD: TTL Serial Interface TXD (0-5V)**
 ### **+5V: +5V from the internal switching power supply**
 ### **PWM: Programmable 0-5V PWM Output. Depending on software this can be used for narrowband simulation or external gauge**
+
+
 
 
 ### **AVR pin header and Serial Interface**
