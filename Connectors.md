@@ -20,5 +20,18 @@
 
 
 
-# **AVR pin header and Serial Interface**
+# **AVR programming pin header, Serial Interface and I/O**
+| Pin    | Description                                                                                                                   |
+| -------| ------------------------------------------------------------------------------------------------------------------------------|
+| +5V    | AVR ISP Interface +5V (from the internal switching power supply)                                                              |
+| MISO   | AVR ISP Interface MISO                                                                                                        |              
+| MOSI   | AVR ISP Interface MOSI                                                                                                        |
+| SCK    | AVR ISP Interface SCK                                                                                                         |
+| GND    | AVR ISP Interface GND                                                                                                         |
+| RST    | AVR ISP Interface RST                                                                                                         |
+| IN     | No Connection oder GND, Connecting to Ground starts heating and measuring **(Maximum allowed voltage only 0-5V on this pin!)**|                                                                             
+| RXD    | TTL Serial Interface RXD (0-5V)                                                                                               |
+| TXD    | TTL Serial Interface TXD (0-5V)                                                                                               |
+| OUT    | Linear Lambda Output 0,5-4,5V (equals AFR 10-20)                                                                              |
+
 ![Power Supply and I/O](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/PinHeader.png)<br/>
