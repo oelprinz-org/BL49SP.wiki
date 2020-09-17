@@ -1,12 +1,12 @@
 # **Bosch LSU 4.9 Connector**
 | Pin  | Description                                                                                                                |
 | -----| ---------------------------------------------------------------------------------------------------------------------------|
-|PIN 1 | Pin 1 on Bosch LSU 4.9 - IP                                                                                                |
-|PIN 2 | Pin 2 on Bosch LSU 4.9 - VM                                                                                                |                                                                             
-|PIN 3 | Pin 3 on Bosch LSU 4.9 - Heater -                                                                                          |
-|PIN 4 | Pin 4 on Bosch LSU 4.9 - Heater +                                                                                          |
-|PIN 5 | Pin 5 on Bosch LSU 4.9 - IA                                                                                                |
-|PIN 6 | Pin 6 on Bosch LSU 4.9 - UN                                                                                                |
+|PIN 1 | Pin 1 on Bosch LSU 4.9 - IP          (red)                                                                                 |
+|PIN 2 | Pin 2 on Bosch LSU 4.9 - VM          (yellow)                                                                              |                                                                             
+|PIN 3 | Pin 3 on Bosch LSU 4.9 - Heater -    (white)                                                                               |
+|PIN 4 | Pin 4 on Bosch LSU 4.9 - Heater +    (grey)                                                                                |
+|PIN 5 | Pin 5 on Bosch LSU 4.9 - IA          (green)                                                                               |
+|PIN 6 | Pin 6 on Bosch LSU 4.9 - UN          (black)                                                                               |
 
 ![Connector for the Bosch LSU 4.9](https://github.com/oelprinz-org/BL49SP/blob/master/wiki/images/LambdaConnector.png)<br/>
 
